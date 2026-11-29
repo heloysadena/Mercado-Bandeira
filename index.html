@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0649a8">
+<title>Mercado Bandeira | Araucária</title>
+<meta name="description" content="Mercado Bandeira em Araucária. Açougue, carnes, padaria, mercearia e ofertas. Domingo tem carne assada e maionese!">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f7fb;color:#202633}
+header{background:#0649a8;color:white;padding:17px 6%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:900}
+.brand img{width:65px;height:65px;border-radius:50%;object-fit:cover}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+.hero{background:linear-gradient(120deg,#03429d,#0874d9);color:white;text-align:center;padding:75px 20px}
+.hero h1{font-size:clamp(35px,7vw,58px);margin-bottom:18px}
+.hero p{font-size:19px;line-height:1.6;max-width:720px;margin:auto}
+.btn{display:inline-block;background:#ed202c;color:white;padding:15px 25px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:25px}
+section{padding:55px 6%}
+h2{text-align:center;color:#0649a8;font-size:30px;margin-bottom:30px}
+.about{text-align:center;max-width:850px;margin:auto;line-height:1.8;font-size:18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:white;padding:28px 18px;border-radius:16px;text-align:center;box-shadow:0 4px 15px #00000010}
+.card .emoji{font-size:48px;margin-bottom:15px}
+.card h3{color:#0649a8;margin-bottom:10px}
+.card p{line-height:1.5;color:#555}
+.sunday{background:#a90c18;color:white;text-align:center}
+.sunday h2{color:white;font-size:clamp(28px,5vw,42px)}
+.sunday p{font-size:19px;line-height:1.7}
+.sunday strong{color:#ffdf69}
+.sunday .btn{background:#0649a8}
+.info{background:white;border-radius:16px;padding:25px;max-width:700px;margin:auto;line-height:2;text-align:center}
+.info strong{color:#0649a8}
+.contact{text-align:center;background:#0649a8;color:white}
+.contact h2{color:white}
+.contact p{font-size:18px;line-height:1.8}
+footer{background:#071d3b;color:white;text-align:center;padding:25px;line-height:1.8}
+footer a{color:white}
+@media(max-width:600px){
+header{flex-direction:column}
+nav{justify-content:center;gap:13px;font-size:14px}
+.hero{padding:55px 18px}
+section{padding:42px 18px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">
+<img src="data:image/jpeg;base64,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" alt="Logo Mercado Bandeira">
+Mercado Bandeira
+</div>
+<nav>
+<a href="#inicio">Início</a>
+<a href="#mercado">O mercado</a>
+<a href="#domingo">Domingo</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+<h1>Seja bem-vindo ao Mercado Bandeira!</h1>
+<p>O mercado que facilita sua vida e leva qualidade, economia e praticidade para a sua casa. Tudo o que você precisa em um só lugar!</p>
+<a class="btn" href="https://wa.me/5541998449605">FALE CONOSCO PELO WHATSAPP</a>
+</section>
+
+<section id="mercado">
+<h2>Conheça o Mercado Bandeira</h2>
+<div class="about">
+<p>Somos o Mercado e Açougue Bandeira, seu mercado de confiança em Passaúna, Araucária!</p>
+<p>Trabalhamos para oferecer produtos de qualidade, carnes selecionadas, pães fresquinhos e tudo aquilo que não pode faltar na sua casa.</p>
+<p>Venha fazer suas compras com a gente. Aqui você encontra variedade, atendimento próximo e aquele cuidado especial com cada cliente!</p>
+</div>
+</section>
+
+<section>
+<h2>Tudo o que você procura em um só lugar!</h2>
+<div class="cards">
+<div class="card">
+<div class="emoji">🥩</div>
+<h3>Açougue</h3>
+<p>Carnes selecionadas, qualidade nos cortes e opções para deixar suas refeições ainda mais especiais.</p>
+</div>
+<div class="card">
+<div class="emoji">🥖</div>
+<h3>Padaria</h3>
+<p>Pães deliciosos para começar bem o dia e acompanhar os melhores momentos em família.</p>
+</div>
+<div class="card">
+<div class="emoji">🛒</div>
+<h3>Mercearia</h3>
+<p>Produtos para o dia a dia, abasteça sua casa com praticidade e facilidade.</p>
+</div>
+<div class="card">
+<div class="emoji">🥤</div>
+<h3>Bebidas</h3>
+<p>Opções para acompanhar suas refeições e reunir a família e os amigos.</p>
+</div>
+</div>
+</section>
+
+<section class="sunday" id="domingo">
+<h2>🍖 TODO DOMINGO TEM SABOR ESPECIAL!</h2>
+<p>Seu domingo fica muito mais gostoso com o Mercado Bandeira!</p>
+<p><strong>🍖 Carne assada!</strong></p>
+<p><strong>🥗 Maionese deliciosa!</strong></p>
+<p>Perfeito para reunir a família e aproveitar aquele almoço especial de domingo.</p>
+<p>Não deixe para depois: venha garantir o seu!</p>
+<a class="btn" href="https://wa.me/5541998449605?text=Ol%C3%A1!%20Gostaria%20de%20saber%20sobre%20a%20carne%20assada%20e%20a%20maionese%20de%20domingo.">QUERO SABER MAIS!</a>
+</section>
+
+<section>
+<h2>📍 Onde estamos e quando funcionamos</h2>
+<div class="info">
+<p>📍 <strong>Endereço:</strong><br>Rua Sandro Fialla, 415 – Passaúna, Araucária – PR</p>
+<p>🕒 <strong>Segunda a sábado:</strong><br>7h30 às 20h</p>
+<p>🕒 <strong>Domingo:</strong><br>7h30 às 13h</p>
+</div>
+</section>
+
+<section class="contact" id="contato">
+<h2>Faça seu pedido ou fale com a gente!</h2>
+<p>Estamos esperando sua visita!</p>
+<p>📱 WhatsApp: (41) 99844-9605</p>
+<a class="btn" href="https://wa.me/5541998449605">CHAMAR NO WHATSAPP</a>
+<br><br>
+<a style="color:white;font-weight:bold" href="https://www.instagram.com/mercado_bandeiraa/" target="_blank">📸 Siga nosso Instagram @mercado_bandeiraa</a>
+</section>
+</main>
+
+<footer>
+<strong>Mercado Bandeira</strong>
+<p>Qualidade, variedade e carinho para você e sua família!</p>
+<p>Passaúna – Araucária, Paraná</p>
+<p>© 2026 Mercado Bandeira. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
